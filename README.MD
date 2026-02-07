@@ -14,7 +14,6 @@ The goal of this project is to provide an easy-to-use system that combines a cle
 - Scalable project structure (separate frontend & backend)
 - Easy local setup for development
 
-> ⚠️ Note: This project is under active development. More features will be added soon.
 
 ---
 
