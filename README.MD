@@ -1,4 +1,4 @@
-# DocumatePro 📄✨
+# DocumatePro
 
 DocumatePro is a document management and processing platform designed to simplify how users upload, organize, and interact with documents through a modern web interface.
 
