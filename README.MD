@@ -1,4 +1,10 @@
+# DocumatePro
 
+DocumatePro is a document management and processing platform designed to simplify how users upload, organize, and interact with documents through a modern web interface.
+
+The goal of this project is to provide an easy-to-use system that combines a clean frontend with a powerful backend to handle document-related workflows efficiently.
+
+---
 
 ## 🚀 Features
 
